@@ -1,0 +1,35 @@
+
+body {
+    font-family: Arial;
+    background-color: #ffffff;
+    text-align: center;
+}
+
+h1 {
+    color: rgb(134, 3, 112);
+}
+
+input {
+    padding: 10px;
+}
+
+button {
+    padding: 10px;
+    cursor: pointer;
+}
+
+li {
+    background-color: white;
+    margin: 10px;
+    padding: 10px;
+    list-style: none;
+}
+
+.done {
+    text-decoration: line-through;
+    color: gray;
+}
+
+#error {
+    color: red;
+}
